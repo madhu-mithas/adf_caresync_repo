@@ -1,0 +1,10 @@
+{
+	"name": "adls_caresync",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://heacareproject.dfs.core.windows.net/"
+		}
+	}
+}
