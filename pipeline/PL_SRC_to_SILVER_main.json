@@ -50,7 +50,7 @@
 					},
 					"activities": [
 						{
-							"name": "set varialble",
+							"name": "Set variable1",
 							"type": "SetVariable",
 							"dependsOn": [],
 							"policy": {
@@ -59,7 +59,7 @@
 							},
 							"userProperties": [],
 							"typeProperties": {
-								"variableName": "test",
+								"variableName": "test1",
 								"value": {
 									"value": "@item().table_id",
 									"type": "Expression"
@@ -78,6 +78,9 @@
 		},
 		"variables": {
 			"test": {
+				"type": "Integer"
+			},
+			"test1": {
 				"type": "Integer"
 			}
 		},
