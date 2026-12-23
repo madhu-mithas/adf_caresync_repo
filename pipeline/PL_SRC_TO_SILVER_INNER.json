@@ -166,7 +166,7 @@
 				"type": "DatabricksNotebook",
 				"dependsOn": [
 					{
-						"activity": "src to landing ingestion",
+						"activity": "landing to bronze",
 						"dependencyConditions": [
 							"Succeeded"
 						]
