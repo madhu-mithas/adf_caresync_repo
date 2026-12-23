@@ -143,7 +143,7 @@
 					"notebookPath": "/caresync-repo/databrick-care-repo/landing_to_bronze",
 					"baseParameters": {
 						"landing_timestamp": {
-							"value": "@activity('Read table details').output.firstRow.landing_timestamp",
+							"value": "@variables('start time')",
 							"type": "Expression"
 						},
 						"table_name": {
@@ -184,7 +184,7 @@
 					"notebookPath": "/caresync-repo/databrick-care-repo/bronze_to_silver",
 					"baseParameters": {
 						"landing_timestamp": {
-							"value": "@activity('Read table details').output.firstRow.landing_timestamp",
+							"value": "@variables('start time')",
 							"type": "Expression"
 						},
 						"table_name": {
