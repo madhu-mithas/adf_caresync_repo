@@ -3,7 +3,7 @@
 	"properties": {
 		"activities": [
 			{
-				"name": "Read tableid from main",
+				"name": "Read table details",
 				"type": "Lookup",
 				"dependsOn": [],
 				"policy": {
@@ -52,7 +52,7 @@
 				"type": "Copy",
 				"dependsOn": [
 					{
-						"activity": "Read tableid from main",
+						"activity": "Read table details",
 						"dependencyConditions": [
 							"Succeeded"
 						]
@@ -76,7 +76,7 @@
 					"source": {
 						"type": "PostgreSqlV2Source",
 						"query": {
-							"value": "select * from PUBLIC.@{activity('Read tableid from main').output.firstRow.souce_table_name}",
+							"value": "select * from PUBLIC.@{activity('Read table details').output.firstRow.source_table_name}",
 							"type": "Expression"
 						},
 						"queryTimeout": "02:00:00"
@@ -113,7 +113,7 @@
 						"parameters": {
 							"container": "landing",
 							"folder": {
-								"value": "@concat(\n    activity('Read tableid from main').output.firstRow.source_system,\n    '/',\n    activity('Read tableid from main').output.firstRow.source_table_name,\n    '/',\n    variables('start time')\n    \n)",
+								"value": "@concat(\n    activity('Read table details').output.firstRow.source_system,\n    '/',\n    activity('Read table details').output.firstRow.source_table_name,\n    '/',\n    variables('start time')\n    \n)",
 								"type": "Expression"
 							}
 						}
