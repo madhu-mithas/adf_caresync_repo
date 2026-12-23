@@ -147,7 +147,7 @@
 							"type": "Expression"
 						},
 						"table_name": {
-							"value": "@activity('Read table details').output.firstRow.source_table_name",
+							"value": "@activity('Read table details').output.firstRow.bronze_table_name",
 							"type": "Expression"
 						},
 						"source_system": {
